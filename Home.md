@@ -11,6 +11,7 @@ This Home page introduces the product and provides a Table of Contents linking t
 ## Table of Contents
 
 - [Glossary & Definitions](Glossary-&-Definitions)
+- [References](References)
 ---
 
 ## Project Introduction
