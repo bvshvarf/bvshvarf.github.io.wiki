@@ -9,7 +9,9 @@ This Home page introduces the product and provides a Table of Contents linking t
 ---
 
 ## Table of Contents
-//This is where the other pages will go
+
+This is where the other pages will go
+
 ---
 
 ## Project Introduction
