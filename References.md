@@ -1,3 +1,4 @@
+**Author:** [Bashar Fakhreddin]
 1. Sequencing Market Size & Outlook, 2030. (2024). *Grandviewresearch.com*. [Link](https://www.grandviewresearch.com/horizon/outlook/sequencing-market-size/global)
 
 2. FASTQ files explained - Illumina Knowledge. (2023). *Illumina.com*. [Link](https://knowledge.illumina.com/software/general/software-general-reference_material-list/000002211)
