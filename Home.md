@@ -1,6 +1,6 @@
 # Home
 
-**Author:** James Gillis
+**Authors:** James Gillis, Bashar Fakhreddin
 
 Welcome to the official wiki for **DataSeq** — a web-based solution designed to simplify the pre-processing of High-Throughput Sequencing (HTS) data.
 
