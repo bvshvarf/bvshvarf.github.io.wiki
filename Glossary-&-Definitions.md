@@ -18,11 +18,13 @@
 
 **Preprocessing pipeline**: A framework for preparing nucleotide sequences for processing and analysis containing a variety of third-party software tools and […] scripts wrapped into specific workflow steps.
 
-**RNA-Sequencing**: A sequencing technique that focuses on RNA molecules to provide information about gene expression and transcription.
+**High-throughput sequencing (HTS)**: A class of technologies which capture a large amount of short-read DNA or RNA fragments. These techniques are essential in many modern genomic, epigenomic, and transcriptomic analyses. Also known as next-generation sequencing (NGS)
 
-**ATAC-Sequencing**: ATAC-Sequencing (or assay for transposase-accessible chromatin with sequencing) is a method for mapping chromatin accessibility (which is the level of physical access to the chromosomal DNA structure that is determined by its variable composition, structure, and dynamics). Through this mapping, ATAC-Sequencing can provide a picture of the regulation of a range of genomic processes such as DNA repair and replication.
+**RNA-Sequencing (RNA-Seq)**: A high-throughput sequencing technique that targets mRNA molecules to provide information about gene expression and transcription.
 
-**WGBS-Sequencing**: Whole Genome Bisulfite Sequencing is a sequencing technique that involves treating genomic DNA with sodium bisulfite prior to sequencing in order to map the locations of chemical modifications called methylation. This methylation and the locations at which it occurs play an important role in the regulation and expression of genome architecture and activity.
+**ATAC-Sequencing (ATAC-Seq)**: Assay for transposase-accessible chromatin using sequencing (ATAC-Sequencing) is a high-throughput sequencing technique for mapping chromatin accessibility (which is the level of physical access to the chromosomal DNA structure that is determined by its variable composition, structure, and dynamics). Through this mapping, ATAC-Seq can provide a picture of the regulation of a range of genomic processes such as DNA repair and replication.
+
+**WGBS**: Whole Genome Bisulfite Sequencing is a high-throughput sequencing technique that involves treating genomic DNA with sodium bisulfite prior to sequencing in order to map the locations of chemical modifications called methylation. This methylation and the locations at which it occurs play an important role in the regulation and expression of genome architecture and activity.
 
 **HIPAA**: The Health Insurance Portability and Accountability Act is a federal law in the United States that regulates the handling of an individuals protected health information (PHI).
 
