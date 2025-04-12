@@ -1,4 +1,4 @@
-**Author:** Bashar Fakhreddin
+**Author(s):** Bashar Fakhreddin
 
 1. Sequencing Market Size & Outlook, 2030. (2024). *Grandviewresearch.com*. [Link](https://www.grandviewresearch.com/horizon/outlook/sequencing-market-size/global)
 
