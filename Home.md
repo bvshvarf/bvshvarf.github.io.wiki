@@ -26,7 +26,7 @@ This Home page introduces the product and provides a Table of Contents linking t
 - [Processes](Processes)
 ### &emsp;Tasks
 - [Upload and Download FastQ files](Preprocessing-and-Downloading-FastQ-Files)
-- [Creatie or Upload Parameters](Upload-or-Create-Configuration-Parameters)
+- [Create or Upload Parameters](Upload-or-Create-Configuration-Parameters)
 - [Feedback and Support](Submitting-Feedback-and-Contacting-Support)
 ---
 
