@@ -1,10 +1,10 @@
-# Frontend Logging — DataSeq  
+
 # **Author(s):** Logan
 
 # Backend Logging — DataSeq  
 **Owner:** Logan
 
-This document outlines the backend logging system in DataSeq, focusing on its differences from frontend logging and its importance in tracking system and job-level operations.
+This section outlines the backend logging system in DataSeq, focusing on its differences from frontend logging and its importance in tracking system and job-level operations.
 
 ---
 
@@ -92,9 +92,11 @@ transports: [
 });
 
 logger.info('JOB_START: Processing sample.fastq');
+```
 
 
-This document outlines the frontend logging system in DataSeq, which captures user interactions and UI-driven events for traceability, debugging, and auditing.
+# **Frontend Logging**
+This section outlines the frontend logging system in DataSeq, which captures user interactions and UI-driven events for traceability, debugging, and auditing.
 
 ---
 
