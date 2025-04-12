@@ -2,7 +2,7 @@
 # **Author(s):** Logan
 
 # Backend Logging — DataSeq  
-**Owner:** Logan
+**Author(s):** Logan
 
 This section outlines the backend logging system in DataSeq, focusing on its differences from frontend logging and its importance in tracking system and job-level operations.
 
