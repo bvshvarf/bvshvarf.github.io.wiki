@@ -23,8 +23,11 @@ This Home page introduces the product and provides a Table of Contents linking t
 - [Glossary & Definitions](Glossary-&-Definitions)
 - [References](References)
 - [User Interface Overview](User-Interface-Overview)
-- [Tasks](Tasks)
 - [Processes](Processes)
+### &emsp;Tasks
+- [Upload and Download FastQ files](Preprocessing-and-Downloading-FastQ-Files)
+- [Creating or Uploading Parameters](Uploading-or-Creating-Configuration-Parameters)
+- [Feedback and Support](Submitting-Feedback-and-Contacting-Support)
 ---
 
 ## Project Introduction
