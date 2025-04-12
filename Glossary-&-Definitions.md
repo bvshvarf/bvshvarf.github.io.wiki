@@ -20,9 +20,9 @@
 
 **High-throughput sequencing (HTS)**: A class of technologies which generate a large amount of short-read DNA or RNA fragments. These techniques are essential in many modern genomic, epigenomic, and transcriptomic analyses. HTS is also known as next-generation sequencing (NGS).
 
-**RNA-Sequencing (RNA-Seq)**: A high-throughput sequencing technique that reads and quantifies mRNA (molecules that help build proteins) to provide information about gene expression (which genes are active) and transcription (the process of converting DNA to RNA).
+**RNA-Sequencing (RNA-seq)**: A high-throughput sequencing technique that reads and quantifies mRNA (molecules that help build proteins) to provide information about gene expression (which genes are active) and transcription (the process of converting DNA to RNA).
 
-**Assay for transposase-accessible chromatin using sequencing (ATAC-Seq)**: A high-throughput sequencing technique used to map chromatin (the material that makes up chromosomes) accessibility across the genome. Through this mapping, ATAC-Seq can provide a picture of the regulation of a range of genomic processes such as DNA repair, transcription, and replication.
+**Assay for transposase-accessible chromatin using sequencing (ATAC-seq)**: A high-throughput sequencing technique used to map chromatin (the material that makes up chromosomes) accessibility across the genome. Through this mapping, ATAC-Seq can provide a picture of the regulation of a range of genomic processes such as DNA repair, transcription, and replication.
 
 **Whole genome bisulfite sequencing (WGBS)**: A high-throughput sequencing technique that uses a chemical treatment (bisulfite) to identify the location of methylated cytosines (cytosines tagged with a chemical group that can reduce or silence gene expression). This technique provides base-resolution insight into epigenetic regulation (gene expression regulation which does not modify the DNA sequence).
 
