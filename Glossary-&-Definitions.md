@@ -24,7 +24,7 @@
 
 **Assay for transposase-accessible chromatin using sequencing (ATAC-Seq)**: A high-throughput sequencing technique used to map chromatin (the material that makes up chromosomes) accessibility across the genome. Through this mapping, ATAC-Seq can provide a picture of the regulation of a range of genomic processes such as DNA repair, transcription, and replication.
 
-**Whole genome bisulfite sequencing (WGBS)**: A high-throughput sequencing technique that uses bisulfite treatment to identify the location of methylated cytosines. This technique provides base-resolution insight into epigenetic regulation.
+**Whole genome bisulfite sequencing (WGBS)**: A high-throughput sequencing technique that uses a chemical treatment (bisulfite) to identify the location of methylated cytosines (cytosines tagged with a chemical group that can reduce or silence gene expression). This technique provides base-resolution insight into epigenetic regulation (gene expression regulation which does not modify the DNA sequence).
 
 **Health Insurance Portability and Accountability Act (HIPAA)**: A federal law in the United States that regulates the handling of an individual;s protected health information (PHI).
 
