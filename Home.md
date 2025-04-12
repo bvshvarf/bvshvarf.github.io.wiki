@@ -6,7 +6,7 @@ Welcome to the official wiki for **DataSeq** — a web-based solution designed t
 
 This Home page introduces the product and provides a Table of Contents linking to other pages of the wiki.
 
-## Team Memebers
+## Team Members
 
 - **Bryan Hawickhorst** – Project Lead/Back-End Developer  
 - **Thomas Carey** – Front-End Developer 
