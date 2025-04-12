@@ -1,5 +1,5 @@
 
-# **Author(s):** Logan
+# **Author(s):** Lee Logan
 
 # Backend Logging — DataSeq  
 
