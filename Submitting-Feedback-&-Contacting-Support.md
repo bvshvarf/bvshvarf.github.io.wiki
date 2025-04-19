@@ -2,4 +2,4 @@
 
 ***
 
-Placeholder for instructions for accessing and using contact/feedback page.
+Placeholder for instructions for accessing and using contact/feedback page
