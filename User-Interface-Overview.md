@@ -1,1 +1,1 @@
-User interface overview can be defined here
+Placeholder for user interface overview
