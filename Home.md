@@ -23,7 +23,7 @@ This Home page introduces the product and provides a Table of Contents linking t
 - [Glossary & Definitions](Glossary-&-Definitions)
 - [References](References)
 - [User Interface Overview](User-Interface-Overview)
-- [Pre-processing Pipelines](Processes)
+- [Pre-processing Pipelines](Preprocessing-Pipelines)
 ### &emsp;Tasks
 - [Upload and Download FastQ files](Preprocessing-and-Downloading-FastQ-Files)
 - [Create or Upload Parameters](Upload-or-Create-Configuration-Parameters)
