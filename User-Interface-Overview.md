@@ -14,8 +14,7 @@ This is the starting point for users working with raw sequencing data. From this
 - Upload your **FASTQ files**
 - Select the type of data (e.g., RNA-seq, ATAC-seq, WGBS)
 - Create and upload your config file
-- Receive report after **qc-step** to influence further choices on your configuration parameters
-- And finally, begin the **automated pre-processing** pipeline
+- Begin the **automated pre-processing** pipeline
 
 [User Manual for Pre-Processing Interface here](Pre‐Processing-Page)
 
