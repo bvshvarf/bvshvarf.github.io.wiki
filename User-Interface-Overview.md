@@ -17,6 +17,8 @@ This is the starting point for users working with raw sequencing data. From this
 - Receive report after **qc-step** to influence further choices on your configuration parameters
 - And finally, begin the **automated pre-processing** pipeline
 
+[User Manual for Pre-Processing Interface here](Pre‐Processing-Page)
+
 ---
 ## Account Page
 ![Account Interface Screenshot](https://github.com/user-attachments/assets/21c2ac65-f15f-4c7d-b12d-f06fd5700445)
@@ -27,6 +29,8 @@ This page is the first page a user will be presented with. On this page, you can
 - Register for a new account (Currently not implemented)
 - Log in with an existing account (Currently not implemented)
 - Or choose to **continue as a guest**
+
+[User Manual for Account Interface here](Account-Page)
 
 ---
 ## Downloads Page
@@ -39,6 +43,8 @@ Once your files have been processed, you can use the Downloads page to:
 - Download your processed **FASTQ files** with the provided ID from the pre-processing interface
 - Download your processed **FASTQ files** (DataSeq Users will do this without an ID)
 
+[User Manual for Downloads Interface here](Downloads-Page)
+
 ---
 ## Feedback and Support Page
 ![Feedback and Support Interface Screenshot](https://github.com/user-attachments/assets/df5fe4d1-a614-4a44-9af8-3612fd962aca)
@@ -48,4 +54,6 @@ If you have questions, encounter problems, or want to send feedback, this is the
 - Submit a support request
 - View frequently asked questions
 - Leave suggestions or report issues
+
+[User Manual for Feedback and Support Interface here](Submitting-Feedback-&-Contacting-Support)
 
