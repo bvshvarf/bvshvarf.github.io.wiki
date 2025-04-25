@@ -24,10 +24,11 @@ This Home page introduces the product and provides a Table of Contents linking t
 - [References](References)
 - [User Interface Overview](User-Interface-Overview)
 - [Pre-processing Pipelines](Preprocessing-Pipelines)
-### &emsp;Tasks
-- [Upload and Download FastQ files](Preprocessing-and-Downloading-FastQ-Files)
-- [Create or Upload Parameters](Upload-or-Create-Configuration-Parameters)
-- [Feedback and Support](Submitting-Feedback-and-Contacting-Support)
+### &emsp;Interfaces(Pages)
+- [Account Page]()
+- [Pre-Processing Page]()
+- [Downloads Page]()
+- [Feedback and Support Page]()
 ---
 
 ## Project Introduction
