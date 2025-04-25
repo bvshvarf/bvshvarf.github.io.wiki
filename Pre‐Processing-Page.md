@@ -6,7 +6,7 @@ The Pre-Processing page is where users begin their journey with **DataSeq**. Thi
 
 ---
 
-## 🔍 Interface Overview
+## Interface Overview
 
 Below is a screenshot of the Pre-Processing page. This includes the header UI, file upload ui, data type selector ui, and configuration creation UI:
 
