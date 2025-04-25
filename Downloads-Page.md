@@ -1,1 +1,1 @@
-Download page releated figures, instructions and tasks go here
+Downloads page releated figures, instructions and tasks go here
