@@ -1,4 +1,7 @@
-# Support Page
+**Author(s):** Griffin Kline
+
+***
+
 ![image](https://github.com/user-attachments/assets/af3539f1-be9a-4b44-a860-33bedbc735ce)
 ## Interacting With the Support Page
 ### How to Access the Support Page
