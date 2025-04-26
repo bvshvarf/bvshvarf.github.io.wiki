@@ -1,7 +1,7 @@
 
 # **Author(s):** Lee Logan
 
-# Backend Logging — DataSeq  
+# Backend Logging — DataSeq
 
 This section outlines the backend logging system in DataSeq, focusing on its differences from frontend logging and its importance in tracking system and job-level operations.
 
@@ -23,7 +23,10 @@ Backend logging shares the following characteristics with the frontend logger:
   Logging behavior is defined in `.env` (e.g., `LOG_MODE=both`, `LOG_FILE_PATH=logs/log.txt`)
 
 - **Future Plans:**  
-  Logging mode may be made configurable at runtime through an administrative settings panel
+  - A runtime-configurable administrative panel for logging control was planned but has been **backlogged**.
+  - **Reason:** The current implementation relies on static `.env` variables, which cannot be modified dynamically at runtime without restarting the server.
+  - **Impact:** Enabling runtime log mode switching would require major project restructuring (e.g., introducing centralized configuration management or dynamic reload systems).
+  - This feature has been deferred to a future major project revision.
 
 ---
 
@@ -57,41 +60,120 @@ Unlike the frontend, backend logs are written to persistent files and support au
   - File size exceeds a defined limit (e.g., 5MB)
   - Time-based rotation (e.g., daily)
 
-- **Rotated File Format:**
+- **Rotated File Format:**  
+  Standard timestamp-based naming (e.g., `log-YYYY-MM-DD.txt`)
 
-- **Common Rotation Tools:**
-- `logrotate` (Linux-based systems)
-- `winston-daily-rotate-file` (Node.js)
-- `RotatingFileHandler` (Python)
+- **Common Rotation Tools:**  
+  - `logrotate` (Linux-based systems)
+  - `winston-daily-rotate-file` (Node.js)
+  - `RotatingFileHandler` (Python)
 
 ---
 
-## Implementation Notes
+## Implementation Details
 
-Backend logging is implemented using structured and scalable logging libraries depending on the stack:
+Backend logging is fully implemented using **Node.js** with the `winston` library and `.env` configuration control.
+### Logger Setup (`backEndLogger.js`)
 
-- **Node.js:** `winston`, `pino`  
-- **Python:** `logging`, `loguru`  
-- **Java:** `Log4j`, `java.util.logging`
+```javascript
+const { createLogger, format, transports } = require('winston');
+const dotenv = require('dotenv');
 
-**work in progress code: (Node.js with Winston):**
+dotenv.config(); // Load .env vars
 
-```js
-const winston = require('winston');
-const logger = winston.createLogger({
-format: winston.format.combine(
-  winston.format.timestamp(),
-  winston.format.printf(({ timestamp, level, message }) =>
-    `[${timestamp}] ${level.toUpperCase()}: ${message}`)
-),
-transports: [
-  new winston.transports.Console(),
-  new winston.transports.File({ filename: 'logs/log.txt' })
-]
+const LOG_MODE = process.env.LOG_MODE || 'both';
+
+const loggerTransports = [];
+
+// Console transport
+if (LOG_MODE === 'console' || LOG_MODE === 'both') {
+  loggerTransports.push(
+    new transports.Console({
+      format: format.combine(
+        format.colorize(),
+        format.printf(({ level, message, timestamp }) => {
+          return `[${timestamp}] [${level}]: ${message}`;
+        })
+      )
+    })
+  );
+}
+
+// File transport
+if (LOG_MODE === 'file' || LOG_MODE === 'both') {
+  loggerTransports.push(
+    new transports.File({
+      filename: 'log.txt',
+      format: format.combine(
+        format.timestamp(),
+        format.printf(({ level, message, timestamp }) => {
+          return `[${timestamp}] [${level.toUpperCase()}]: ${message}`;
+        })
+      )
+    })
+  );
+}
+
+const logger = createLogger({
+  level: 'info',
+  format: format.timestamp(),
+  transports: loggerTransports
 });
 
-logger.info('JOB_START: Processing sample.fastq');
+module.exports = logger;
 ```
+
+#  **ExampleUsage
+Here is an example usage of the backend logger in one of the controller.js files of the project's backend server code:
+
+```javascript
+const logger = require('../utils/backEndLogger');
+
+function login(req, res) {
+    const user_email = req.body.user_email;
+    const user_password = req.body.user_password;
+
+    logger.info('/user/login request received');
+
+    if (user_email && user_password) {
+        logger.info(`Login attempt for: ${user_email}`);
+        res.sendStatus(200);
+    } else {
+        logger.warn(`Bad login attempt. Email: ${user_email}`);
+        res.status(400).json({ error: 'Null email or password' });
+    }
+}
+
+function signup(req, res) {
+    const user_email = req.body.user_email;
+    const user_password = req.body.user_password;
+
+    logger.info('/user/signup request received');
+
+    if (user_email && user_password) {
+        logger.info(`Signup attempt for: ${user_email}`);
+        res.sendStatus(200);
+    } else {
+        logger.warn(`Bad signup attempt. Email: ${user_email}`);
+        res.status(400).json({ error: 'Null email or password' });
+    }
+}
+
+module.exports = { login, signup };
+```
+
+
+...
+
+#  **Backend Changelog of recent changes as of Date:**
+
+| Date         | Change Description                               | Author     |
+|--------------|--------------------------------------------------|------------|
+| 2025-04-25   | Initial full backend logging system implemented with Winston; administrative panel for logging mode was backlogged due to architectural limitations of .env-based config. As well new var added to the .env file along with frontend var | Lee Logan |
+
+---
+
+
 
 
 # **Frontend Logging**
@@ -116,6 +198,10 @@ Frontend logging shares the following characteristics with the backend logger:
 
 - **Future Plans:**  
   A runtime-configurable UI setting is planned for future enhancement
+
+  Note: FEATURE HAS BEEN BACKLOGGED FOR NOW AS CURRENT IMPLIMENTATION UTILIZING A .ENV FILE MAKES IT IMPOSSIBLE TO CHANGE THE VARIABLES FROM THE 
+  FRON END REACT APP AS FAR AS MY RESEARCH HAS FOUND MAY BE CHANGED OR IMPLIMENTED DIFFERENTLY IN THE FUTURE.
+
 
 ---
 
@@ -161,8 +247,22 @@ Logging is implemented in JavaScript and uses a flexible utility architecture. B
 **Example (`clientLogger.js`):**
 
 ```js
+// src/utils/clientLogger.js
+
+let logBuffer = ""; // Used for file logging
+
+const LOG_MODE = import.meta.env.VITE_LOG_MODE || 'console'; // 'console', 'file', or 'both'
+
+function getTimestamp() {
+  return new Date().toISOString().replace('T', ' ').substring(0, 19);
+}
+
+function formatLog(actionType, message) {
+  return `[${getTimestamp()}] ${actionType.toUpperCase()}: ${message}`;
+}
+
 function log(actionType, message) {
-  const formatted = `[${new Date().toISOString().replace('T', ' ').substring(0, 19)}] ${actionType.toUpperCase()}: ${message}`;
+  const formatted = formatLog(actionType, message);
 
   if (LOG_MODE === 'console' || LOG_MODE === 'both') {
     console.log(formatted);
@@ -172,3 +272,96 @@ function log(actionType, message) {
     logBuffer += formatted + '\n';
   }
 }
+
+// Optional: Trigger download of current log buffer as log.txt
+function downloadLog() {
+  const blob = new Blob([logBuffer], { type: 'text/plain' });
+  const url = URL.createObjectURL(blob);
+
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'log.txt';
+  a.click();
+
+  URL.revokeObjectURL(url);
+}
+
+// Optional: Clear log buffer (e.g., after download or reset)
+function clearLog() {
+  logBuffer = "";
+}
+
+export default log;
+export { downloadLog, clearLog };
+
+```
+
+#  **Example Usage**
+Here is an example of the frontend logger being used to log what a user is uploading into the FASTQ upload form and if that file was successfully passed to the server or rejected for whatever reason.
+```js
+
+function FastQForm({ setIsUploaded, setUploadID }) {
+    const [selectedFile, setSelectedFile] = useState(null);
+
+    const handleFileChange = (event) => {
+      const file = event.target.files[0];
+      setSelectedFile(file);
+      log("SELECT_FILE", file ? `User selected file: ${file.name}` : "No file selected");
+    };
+  
+    const handleUpload = async () => {
+      if (!selectedFile) {
+        alert("Please select a fastQ file for preprocessing");
+        log("UPLOAD_FAIL", "Upload attempted with no file selected");
+        return;
+      }
+
+      //Generates an id for associativity with config.yaml file
+      const newID = uuidv4();
+      const formData = new FormData();
+      formData.append("uploadID", newID);
+      formData.append('file', selectedFile);
+      
+  
+      try {
+        const response = await fetch('/api/upload', { 
+          method: 'POST',
+          body: formData,
+        });
+        // just invert with ! to test setIsUploaded functionality
+        if (response.ok) {
+          alert("FastQ file uploaded successfully");
+          log("UPLOAD", `FastQ file uploaded: ${selectedFile.name}`);
+          setUploadID(newID);
+          setIsUploaded(true);
+        } else {
+          alert("FastQ file upload failed");
+          log("UPLOAD_FAIL", `Server responded with status ${response.status}`);
+        }
+      } catch (error) {
+        console.error("There was an error uploading the FastQ file:", error);
+        alert("An error occurred during FastQ file upload");
+        log("UPLOAD_ERROR", `Error during upload: ${error.message}`);
+      }
+    };
+
+    return (
+    <Card className="p-3 border">
+        <h3>FastQ File Input</h3>
+      <input className="fastQinputInput" type="file" onChange={handleFileChange} />
+      <button className="mt-2" onClick={handleUpload} disabled={!selectedFile}>Upload File</button>
+      {selectedFile && (
+        <p>Selected file: {selectedFile.name}</p>
+      )}
+    </Card>
+    )
+}
+
+```
+#  **Frontend Changelog of recent changes as of Date:**
+
+| Date         | Change Description                               | Author     |
+|--------------|--------------------------------------------------|------------|
+| 2025-04-25   | New var added to the .env file along with frontend var | Lee Logan |
+
+---
