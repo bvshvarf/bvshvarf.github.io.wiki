@@ -1,6 +1,6 @@
 # Glossary & Definitions
 
-**Author(s)**: James Gillis, Bryan Hawickhorst
+**Author(s)**: James Gillis, Bryan Hawickhorst, Thomas Carey
 
 ---
 
