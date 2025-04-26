@@ -31,7 +31,7 @@ For any one of the three datatypes, the first parameter that must be provided is
 Once the Parameters have been selected, click the Use Config button and continue on to submit for preprocessing
 ![Screenshot 2025-04-25 224233](https://github.com/user-attachments/assets/2cc46633-a08e-4c42-8cf8-8d7f833103fc)
 
-
+(You can also save the set of parameters you have chosen using the Download Config File button in the bottom right of the menu)
 
 [Return to Pre-Processing Interface Manual](Pre‐Processing-Page)
 
