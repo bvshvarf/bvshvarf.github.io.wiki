@@ -365,3 +365,43 @@ function FastQForm({ setIsUploaded, setUploadID }) {
 | 2025-04-25   | New var added to the .env file along with frontend var | Lee Logan |
 
 ---
+
+
+# **USING LOGGING FEATURES IN THE APPLICATION**
+## Accessing Logs
+
+This section outlines how both frontend and backend logs can be viewed or retrieved during development and deployment.
+
+---
+
+### Frontend Logs
+
+Frontend logs are available through two main methods:
+
+- **Web Developer Console (Web Terminal)**  
+  - Logs are immediately output to the browser’s built-in developer console.  
+  - To view, press `F12` or `Ctrl+Shift+I` to open Developer Tools, then navigate to the **Console** tab.
+
+- **Download Log File via UI**  
+  - Users can click the **"Download Log"** button located on the header of the DataSeq application.  
+  - This triggers a download of the current log buffer into a text file (`log.txt`), containing all actions logged during the session.
+
+---
+
+### Backend Logs
+
+Backend logs are accessible in two locations:
+
+- **Development Terminal Output**  
+  - Logs are streamed live to the backend server’s terminal window (e.g., Visual Studio Code terminal, Node.js console, or cloud service terminal).
+
+- **Persistent Log File**  
+  - A permanent record of backend logs is stored in a file (`log.txt`) in the server’s local filesystem.  
+  - This file accumulates logs across sessions and can be reviewed manually or archived as needed.
+
+---
+
+**Notes:**
+- Console logs (both frontend and backend) are particularly useful during active development and debugging.
+- File logs (`log.txt`) ensure long-term traceability for auditing, troubleshooting, and analysis after deployment.
+
