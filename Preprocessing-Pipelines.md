@@ -3,10 +3,7 @@
 ***
 
 ## Overview
-DataSeq provides automated preprocessing pipelines for three types of genomic data:
-**RNA-seq**
-**ATAC-seq**
-**WGBS**
+DataSeq provides automated preprocessing pipelines for three types of genomic data: **RNA-seq**, **ATAC-seq**, and **WGBS**
 
 Each pipeline cleans raw sequencing data and prepares it for downstream analysis by following standardized steps.
 
