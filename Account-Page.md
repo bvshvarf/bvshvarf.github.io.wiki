@@ -1,4 +1,4 @@
-Account Page related figures, instructions and tasks go here
+**Author(s):** Bashar Fakhreddin
 
 [Return to User Interface Overview](User-Interface-Overview)
 
