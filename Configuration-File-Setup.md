@@ -24,7 +24,7 @@ For any one of the three datatypes, the first parameter that must be provided is
 
 ## Second Set of Parameters
 
-### Parameters:
+**Parameters:**
 * minQual: The minimum quality to keep bases from the side of a read (20 by default)
 * Standard Adapter (can be 'illumina', 'nextera', or 'small_rna') See the [Trimgalore User Manual](https://github.com/FelixKrueger/TrimGalore/blob/master/Docs/Trim_Galore_User_Guide.md) for more information
 
