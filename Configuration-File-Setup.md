@@ -10,7 +10,7 @@ Once a fastQ file has been successfully uploaded, the configuration element beco
 
 The user can choose to create a new set of parameters using our GUI with the Create Config button, 
 
-![Screenshot 2025-04-25 184129](https://github.com/user-attachments/assets/72df371b-28ab-47f6-8cc7-e501023a67eb)
+![Screenshot 2025-04-25 184127](https://github.com/user-attachments/assets/319685ee-25b4-43d2-bbc0-669e29b3c544)
 
 or upload parameters in a yaml configuration file with the Select Config button.          
                
